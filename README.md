@@ -46,3 +46,5 @@ I would use Google AI Studio when I need a quick prototype or UI demo because it
 ### AI Pair Programming
 
 I would use Cursor or GitHub Copilot for production projects because I had full control over the implementation and could easily modify the code later.
+
+Updated README for assignment submission.
